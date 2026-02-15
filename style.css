@@ -506,6 +506,7 @@ ul {
         padding: 30px 0;
         box-shadow: 0 10px 30px rgba(179, 156, 208, 0.15);
         border-radius: 0 0 20px 20px;
+        color: black;
         /* Rounded bottom corners */
 
         /* Animation Base State */
@@ -557,6 +558,15 @@ ul {
 
     .hamburger {
         display: block;
+    }
+
+    .nav-links li a {
+        color: var(--text-color);
+        font-size: 1.2rem;
+    }
+
+    .nav-links li a:hover {
+        color: var(--primary-color);
     }
 
     .hero-title {
